@@ -16,10 +16,10 @@ class WishListKuApp extends StatelessWidget {
       title: 'WishListKu',
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(
-          seedColor: const Color(0xFF8064C8),
+          seedColor: const Color(0xFF66836F),
         ),
         useMaterial3: true,
-        scaffoldBackgroundColor: const Color(0xFFF7F5FC),
+        scaffoldBackgroundColor: const Color(0xFFF6F4EC),
       ),
       home: const HomeScreen(),
     );
@@ -241,12 +241,12 @@ class _HomeScreenState extends State<HomeScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: const Color(0xFFF7F5FC),
+        backgroundColor: const Color(0xFFF6F4EC),
         title: const Text(
           'WishListKu',
           style: TextStyle(
             fontWeight: FontWeight.bold,
-            color: Color(0xFF8064C8),
+            color: Color(0xFF66836F),
           ),
         ),
       ),
@@ -282,7 +282,7 @@ class _HomeScreenState extends State<HomeScreen> {
               width: double.infinity,
               padding: const EdgeInsets.all(20),
               decoration: BoxDecoration(
-                color: const Color(0xFF8064C8),
+                color: const Color(0xFF66836F),
                 borderRadius: BorderRadius.circular(18),
               ),
               child: Column(
@@ -349,10 +349,10 @@ class _HomeScreenState extends State<HomeScreen> {
                           ),
                           child: ListTile(
                             leading: CircleAvatar(
-                              backgroundColor: const Color(0xFFECE5FA),
+                              backgroundColor: const Color(0xFFE5EBDD),
                               child: Icon(
                                 item.ikon,
-                                color: const Color(0xFF8064C8),
+                                color: const Color(0xFF66836F),
                               ),
                             ),
 
@@ -374,7 +374,7 @@ class _HomeScreenState extends State<HomeScreen> {
                                 IconButton(
                                   icon: const Icon(
                                     Icons.edit,
-                                    color: Color(0xFF8064C8),
+                                    color: Color(0xFF66836F),
                                   ),
                                   onPressed: () {
                                     editWishlist(index);
@@ -426,7 +426,7 @@ class _HomeScreenState extends State<HomeScreen> {
 
       // TOMBOL TAMBAH
       floatingActionButton: FloatingActionButton(
-        backgroundColor: const Color(0xFF8064C8),
+        backgroundColor: const Color(0xFF66836F),
         foregroundColor: Colors.white,
         onPressed: tambahWishlist,
         child: const Icon(Icons.add),
@@ -556,7 +556,7 @@ class _TambahWishlistScreenState
               width: double.infinity,
               child: FilledButton(
                 style: FilledButton.styleFrom(
-                  backgroundColor: const Color(0xFF8064C8),
+                  backgroundColor: const Color(0xFF66836F),
                 ),
                 onPressed: simpanWishlist,
                 child: Text(
